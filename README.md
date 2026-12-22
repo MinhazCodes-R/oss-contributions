@@ -8,12 +8,13 @@ _Last updated: 2026-12-22_
 
 | Merged | Open | Closed unmerged | Reviews |
 |---|---|---|---|
-| 1 | 13 | 1 | 1 |
+| 2 | 12 | 1 | 1 |
 
 ## Pull requests
 
 | Status | PR | What | Opened | Note |
 |---|---|---|---|---|
+| ✅ Merged | [ouch#1156](https://github.com/ouch-org/ouch/pull/1156) | Match file extensions regardless of case | 2026-12-22 | [note](PRs/ouch-1156.md) |
 | ✅ Merged | [amber-docs#235](https://github.com/amber-lang/amber-docs/pull/235) | Document that `and`/`or` don't short-circuit function calls | 2026-12-21 | [note](PRs/amber-docs-235.md) |
 | 🟡 Open | [amber#1250](https://github.com/amber-lang/amber/pull/1250) | Make `silent`/`suppress` cover whole pipelines | 2026-12-22 | [note](PRs/amber-1250.md) |
 | 🟡 Open | [amber#1251](https://github.com/amber-lang/amber/pull/1251) | Stop `lines()` loops reading the wrong file under `suppress`/`silent` | 2026-12-22 | [note](PRs/amber-1251.md) |
@@ -27,7 +28,6 @@ _Last updated: 2026-12-22_
 | 🟡 Open | [amber#1254](https://github.com/amber-lang/amber/pull/1254) | Keep quotes that are part of a `.env` value | 2026-12-22 | [note](PRs/amber-1254.md) |
 | 🟡 Open | [restyle#363](https://github.com/Shopify/restyle/pull/363) | Update styles when object props change | 2026-12-22 | [note](PRs/restyle-363.md) |
 | 🟡 Open | [kotlinpoet#2466](https://github.com/square/kotlinpoet/pull/2466) | Escape `Char` annotation values in KSP | 2026-12-22 | [note](PRs/kotlinpoet-2466.md) |
-| 🟡 Open | [ouch#1156](https://github.com/ouch-org/ouch/pull/1156) | Match file extensions regardless of case | 2026-12-22 | [note](PRs/ouch-1156.md) |
 | ❌ Closed | [amber#1235](https://github.com/amber-lang/amber/pull/1235) | Same fix, wrong base branch (replaced by #1250) | 2026-12-21 | [note](PRs/amber-1250.md) |
 
 ## Reviews
