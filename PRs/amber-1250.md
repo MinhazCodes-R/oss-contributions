@@ -25,3 +25,6 @@ Two validity tests (fail before, pass after) and two compile tests.
 
 ## Explaining it
 A redirect like `>/dev/null` attaches to one command. In `a | b >/dev/null`, only `b` is redirected. Braces group the commands into one compound command, so the redirect applies to all of them, and unlike `( ... )` they don't start a subshell.
+
+## Review follow-up (2026-12-22)
+CodeRabbit noted that closing the group with `; }` broke commands ending in a `# comment` or `;`. Reproduced, then closed the group with a newline and added `silent_pipeline_terminators.ab`.

@@ -21,3 +21,6 @@ A validity test (fails before, passes after).
 
 ## Explaining it
 Bash applies redirects left to right. `2>/dev/null >&2` first discards stderr, then points stdout at the same place, so the message is hidden. In the reverse order stdout would get the original stderr and the message would still print.
+
+## Review follow-up (2026-12-22)
+Mte90 asked for the test to live in the existing `sleep.ab`. Moved it there and removed the separate file.
