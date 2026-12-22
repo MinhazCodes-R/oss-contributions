@@ -1,0 +1,39 @@
+# Open source contributions
+
+Record of contributions from [MinhazCodes-R](https://github.com/MinhazCodes-R) to repositories I don't own. Open this folder as an Obsidian vault, or browse it on GitHub.
+
+_Last updated: 2026-12-22_
+
+## Dashboard
+
+| Merged | Open | Closed unmerged | Reviews |
+|---|---|---|---|
+| 1 | 1 | 1 | 1 |
+
+## Pull requests
+
+| Status | PR | What | Opened | Note |
+|---|---|---|---|---|
+| ✅ Merged | [amber-docs#235](https://github.com/amber-lang/amber-docs/pull/235) | Document that `and`/`or` don't short-circuit function calls | 2026-12-21 | [note](PRs/amber-docs-235.md) |
+| 🟡 Open | [amber#1250](https://github.com/amber-lang/amber/pull/1250) | Make `silent`/`suppress` cover whole pipelines | 2026-12-22 | [note](PRs/amber-1250.md) |
+| ❌ Closed | [amber#1235](https://github.com/amber-lang/amber/pull/1235) | Same fix, wrong base branch (replaced by #1250) | 2026-12-21 | [note](PRs/amber-1250.md) |
+
+## Reviews
+
+| PR | Opened | Note |
+|---|---|---|
+| [ipython#15319](https://github.com/ipython/ipython/pull/15319) | 2026-12-21 | [note](Reviews/ipython-15319.md) |
+
+## Projects
+- [amber](Projects/amber.md)
+- [ipython](Projects/ipython.md)
+- [agentic_security](Projects/agentic_security.md)
+- [Other projects looked at](Projects/others.md)
+
+## Before opening a PR
+1. Check the repo's default branch and the base of recently merged PRs.
+2. Read CONTRIBUTING.md / AGENTS.md, especially AI and duplicate-PR rules.
+3. Search open and closed PRs for the issue, and check for claim comments.
+4. Reproduce the bug on the latest development branch; many open issues are already fixed.
+5. Write the failing test first, then compare the full suite against a clean baseline.
+6. Read the diff yourself and disclose AI use.
