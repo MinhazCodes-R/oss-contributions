@@ -8,7 +8,7 @@ _Last updated: 2026-12-22_
 
 | Merged | Open | Closed unmerged | Reviews |
 |---|---|---|---|
-| 1 | 3 | 1 | 1 |
+| 1 | 4 | 1 | 1 |
 
 ## Pull requests
 
@@ -18,6 +18,7 @@ _Last updated: 2026-12-22_
 | 🟡 Open | [amber#1250](https://github.com/amber-lang/amber/pull/1250) | Make `silent`/`suppress` cover whole pipelines | 2026-12-22 | [note](PRs/amber-1250.md) |
 | 🟡 Open | [amber#1251](https://github.com/amber-lang/amber/pull/1251) | Stop `lines()` loops reading the wrong file under `suppress`/`silent` | 2026-12-22 | [note](PRs/amber-1251.md) |
 | 🟡 Open | [amber#1252](https://github.com/amber-lang/amber/pull/1252) | Fix `sleep` error redirect going to file descriptor 22 | 2026-12-22 | [note](PRs/amber-1252.md) |
+| 🟡 Open | [restyle#362](https://github.com/Shopify/restyle/pull/362) | Fix compose types for themes without `borderRadii`/`zIndices` | 2026-12-22 | [note](PRs/restyle-362.md) |
 | ❌ Closed | [amber#1235](https://github.com/amber-lang/amber/pull/1235) | Same fix, wrong base branch (replaced by #1250) | 2026-12-21 | [note](PRs/amber-1250.md) |
 
 ## Reviews
@@ -29,6 +30,7 @@ _Last updated: 2026-12-22_
 ## Projects
 - [amber](Projects/amber.md)
 - [ipython](Projects/ipython.md)
+- [restyle](Projects/restyle.md)
 - [agentic_security](Projects/agentic_security.md)
 - [Other projects looked at](Projects/others.md)
 
