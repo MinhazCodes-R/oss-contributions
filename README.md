@@ -2,13 +2,13 @@
 
 Record of contributions from [MinhazCodes-R](https://github.com/MinhazCodes-R) to repositories I don't own. Open this folder as an Obsidian vault, or browse it on GitHub.
 
-_Last updated: 2026-12-22_
+_Last updated: 2026-12-23_
 
 ## Dashboard
 
 | Merged | Open | Closed unmerged | Reviews |
 |---|---|---|---|
-| 2 | 12 | 1 | 1 |
+| 3 | 11 | 1 | 1 |
 
 ## Pull requests
 
@@ -25,7 +25,7 @@ _Last updated: 2026-12-22_
 | 🟡 Open | [arboard#266](https://github.com/1Password/arboard/pull/266) | Return an error for empty images on macOS | 2026-12-22 | [note](PRs/arboard-266.md) |
 | 🟡 Open | [toxiproxy#814](https://github.com/Shopify/toxiproxy/pull/814) | Let proxies returned by `Populate` be saved | 2026-12-22 | [note](PRs/toxiproxy-814.md) |
 | 🟡 Open | [toxiproxy#815](https://github.com/Shopify/toxiproxy/pull/815) | Close `timeout` connections while data flows | 2026-12-22 | [note](PRs/toxiproxy-815.md) |
-| 🟡 Open | [amber#1254](https://github.com/amber-lang/amber/pull/1254) | Keep quotes that are part of a `.env` value | 2026-12-22 | [note](PRs/amber-1254.md) |
+| ✅ Merged | [amber#1254](https://github.com/amber-lang/amber/pull/1254) | Keep quotes that are part of a `.env` value | 2026-12-22 | [note](PRs/amber-1254.md) |
 | 🟡 Open | [restyle#363](https://github.com/Shopify/restyle/pull/363) | Update styles when object props change | 2026-12-22 | [note](PRs/restyle-363.md) |
 | 🟡 Open | [kotlinpoet#2466](https://github.com/square/kotlinpoet/pull/2466) | Escape `Char` annotation values in KSP | 2026-12-22 | [note](PRs/kotlinpoet-2466.md) |
 | ❌ Closed | [amber#1235](https://github.com/amber-lang/amber/pull/1235) | Same fix, wrong base branch (replaced by #1250) | 2026-12-21 | [note](PRs/amber-1250.md) |
