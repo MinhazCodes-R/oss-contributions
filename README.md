@@ -2,13 +2,13 @@
 
 Record of contributions from [MinhazCodes-R](https://github.com/MinhazCodes-R) to repositories I don't own. Open this folder as an Obsidian vault, or browse it on GitHub.
 
-_Last updated: 2026-12-23_
+_Last updated: 2026-12-24_
 
 ## Dashboard
 
 | Merged | Open | Closed unmerged | Reviews |
 |---|---|---|---|
-| 3 | 11 | 1 | 1 |
+| 4 | 10 | 1 | 1 |
 
 ## Pull requests
 
@@ -17,7 +17,7 @@ _Last updated: 2026-12-23_
 | ✅ Merged | [ouch#1156](https://github.com/ouch-org/ouch/pull/1156) | Match file extensions regardless of case | 2026-12-22 | [note](PRs/ouch-1156.md) |
 | ✅ Merged | [amber-docs#235](https://github.com/amber-lang/amber-docs/pull/235) | Document that `and`/`or` don't short-circuit function calls | 2026-12-21 | [note](PRs/amber-docs-235.md) |
 | 🟡 Open | [amber#1250](https://github.com/amber-lang/amber/pull/1250) | Make `silent`/`suppress` cover whole pipelines | 2026-12-22 | [note](PRs/amber-1250.md) |
-| 🟡 Open | [amber#1251](https://github.com/amber-lang/amber/pull/1251) | Stop `lines()` loops reading the wrong file under `suppress`/`silent` | 2026-12-22 | [note](PRs/amber-1251.md) |
+| ✅ Merged | [amber#1251](https://github.com/amber-lang/amber/pull/1251) | Stop `lines()` loops reading the wrong file under `suppress`/`silent` | 2026-12-22 | [note](PRs/amber-1251.md) |
 | 🟡 Open | [amber#1252](https://github.com/amber-lang/amber/pull/1252) | Fix `sleep` error redirect going to file descriptor 22 | 2026-12-22 | [note](PRs/amber-1252.md) |
 | 🟡 Open | [restyle#362](https://github.com/Shopify/restyle/pull/362) | Fix compose types for themes without `borderRadii`/`zIndices` | 2026-12-22 | [note](PRs/restyle-362.md) |
 | 🟡 Open | [toxiproxy#813](https://github.com/Shopify/toxiproxy/pull/813) | Keep toxicity on `toxic update` | 2026-12-22 | [note](PRs/toxiproxy-813.md) |
