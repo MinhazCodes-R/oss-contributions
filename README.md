@@ -8,7 +8,7 @@ _Last updated: 2026-12-26_
 
 | Merged | Open | Closed unmerged | Reviews |
 |---|---|---|---|
-| 6 | 8 | 1 | 1 |
+| 6 | 12 | 1 | 1 |
 
 ## Pull requests
 
@@ -29,6 +29,10 @@ _Last updated: 2026-12-26_
 | 🟡 Open | [restyle#363](https://github.com/Shopify/restyle/pull/363) | Update styles when object props change | 2026-12-22 | [note](PRs/restyle-363.md) |
 | ✅ Merged | [kotlinpoet#2466](https://github.com/square/kotlinpoet/pull/2466) | Escape `Char` annotation values in KSP | 2026-12-22 | [note](PRs/kotlinpoet-2466.md) |
 | ❌ Closed | [amber#1235](https://github.com/amber-lang/amber/pull/1235) | Same fix, wrong base branch (replaced by #1250) | 2026-12-21 | [note](PRs/amber-1250.md) |
+| 🟡 Open | [passkey-rs#157](https://github.com/1Password/passkey-rs/pull/157) | Stop a filtered allow list from accepting any credential | 2026-12-26 | [note](PRs/passkey-rs-157.md) |
+| 🟡 Open | [passkey-rs#158](https://github.com/1Password/passkey-rs/pull/158) | Ignore truncated CTAPHID packets instead of panicking | 2026-12-26 | [note](PRs/passkey-rs-158.md) |
+| 🟡 Open | [passkey-rs#159](https://github.com/1Password/passkey-rs/pull/159) | Accept the largest CTAPHID message | 2026-12-26 | [note](PRs/passkey-rs-159.md) |
+| 🟡 Open | [passkey-rs#160](https://github.com/1Password/passkey-rs/pull/160) | Accept `null` for `timeout` and `requireResidentKey` | 2026-12-26 | [note](PRs/passkey-rs-160.md) |
 
 ## Reviews
 
@@ -43,6 +47,7 @@ _Last updated: 2026-12-26_
 - [toxiproxy](Projects/toxiproxy.md)
 - [kotlinpoet](Projects/kotlinpoet.md)
 - [arboard](Projects/arboard.md)
+- [passkey-rs](Projects/passkey-rs.md)
 - [agentic_security](Projects/agentic_security.md)
 - [Other projects looked at](Projects/others.md)
 
