@@ -1,6 +1,6 @@
 ---
 repo: square/kotlinpoet
-status: open
+status: merged
 opened: 2026-12-22
 language: Kotlin
 ---
