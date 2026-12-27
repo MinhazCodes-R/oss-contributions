@@ -2,13 +2,13 @@
 
 Record of contributions from [MinhazCodes-R](https://github.com/MinhazCodes-R) to repositories I don't own. Open this folder as an Obsidian vault, or browse it on GitHub.
 
-_Last updated: 2026-12-26_
+_Last updated: 2026-12-27_
 
 ## Dashboard
 
 | Merged | Open | Closed unmerged | Reviews |
 |---|---|---|---|
-| 6 | 12 | 1 | 1 |
+| 6 | 14 | 1 | 1 |
 
 ## Pull requests
 
@@ -33,6 +33,8 @@ _Last updated: 2026-12-26_
 | 🟡 Open | [passkey-rs#158](https://github.com/1Password/passkey-rs/pull/158) | Ignore truncated CTAPHID packets instead of panicking | 2026-12-26 | [note](PRs/passkey-rs-158.md) |
 | 🟡 Open | [passkey-rs#159](https://github.com/1Password/passkey-rs/pull/159) | Accept the largest CTAPHID message | 2026-12-26 | [note](PRs/passkey-rs-159.md) |
 | 🟡 Open | [passkey-rs#160](https://github.com/1Password/passkey-rs/pull/160) | Accept `null` for `timeout` and `requireResidentKey` | 2026-12-26 | [note](PRs/passkey-rs-160.md) |
+| 🟡 Open | [arboard#271](https://github.com/1Password/arboard/pull/271) | Keep the clipboard when no file path is valid on macOS | 2026-12-27 | [note](PRs/arboard-271.md) |
+| 🟡 Open | [arboard#272](https://github.com/1Password/arboard/pull/272) | Decode non-UTF-8 and `localhost` file URIs on Linux | 2026-12-27 | [note](PRs/arboard-272.md) |
 
 ## Reviews
 
