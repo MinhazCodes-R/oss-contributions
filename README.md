@@ -8,7 +8,7 @@ _Last updated: 2027-01-01_
 
 | Merged | Open | Closed unmerged | Reviews |
 |---|---|---|---|
-| 10 | 110 | 2 | 1 |
+| 11 | 112 | 2 | 1 |
 
 <!-- needs-me:start -->
 ## Needs me
@@ -18,6 +18,7 @@ _Last updated: 2027-01-01_
 | [dd-trace-go#6291](https://github.com/DataDog/dd-trace-go/pull/6291) | a check is failing |
 | [luau#3245](https://github.com/luau-lang/luau/pull/3245) | a check is failing |
 | [luau#3246](https://github.com/luau-lang/luau/pull/3246) | ericplane commented on 2026-12-28 |
+| [amber#1388](https://github.com/amber-lang/amber/pull/1388) | Mte90 commented on 2027-01-01 |
 <!-- needs-me:end -->
 
 ## Pull requests
@@ -59,7 +60,7 @@ _Last updated: 2027-01-01_
 | 🟡 Open | [alloy#8077](https://github.com/grafana/alloy/pull/8077) | fix(loki.process): Set every stage.logfmt mapping that reads the same key | 2026-12-26 | - |
 | 🟡 Open | [alloy#8078](https://github.com/grafana/alloy/pull/8078) | fix(loki.process): Do not split UTF-8 characters in stage.truncate | 2026-12-26 | - |
 | ✅ Merged | [amber#1278](https://github.com/amber-lang/amber/pull/1278) | fix(compiler): skip comments before the statement of a `:` block | 2026-12-26 | - |
-| 🟡 Open | [amber#1279](https://github.com/amber-lang/amber/pull/1279) | fix(std): make split() work on ksh93u+ | 2026-12-26 | - |
+| ✅ Merged | [amber#1279](https://github.com/amber-lang/amber/pull/1279) | fix(std): make split() work on ksh93u+ | 2026-12-26 | - |
 | 🟡 Open | [restyle#364](https://github.com/Shopify/restyle/pull/364) | Fix crash when the theme has no default variant | 2026-12-26 | [note](PRs/restyle-364.md) |
 | 🟡 Open | [restyle#365](https://github.com/Shopify/restyle/pull/365) | Fix crash when a variant sets visible | 2026-12-26 | [note](PRs/restyle-365.md) |
 | 🟡 Open | [restyle#366](https://github.com/Shopify/restyle/pull/366) | Fix unresolvable 'types' import in type declarations | 2026-12-26 | [note](PRs/restyle-366.md) |
@@ -146,6 +147,9 @@ _Last updated: 2027-01-01_
 | 🟡 Open | [rushstack#6360](https://github.com/microsoft/rushstack/pull/6360) | [rush] Fix `rush change --verify` missing change files under strictChangefileValidation | 2026-12-31 | - |
 | 🟡 Open | [rushstack#6361](https://github.com/microsoft/rushstack/pull/6361) | [package-deps-hash] Fix computing the repo state during a merge conflict | 2026-12-31 | - |
 | 🟡 Open | [rushstack#6362](https://github.com/microsoft/rushstack/pull/6362) | [rush] Warn when PNPM 11 ignores unsupportedPackageJsonSettings.pnpm | 2026-12-31 | - |
+| 🟡 Open | [rushstack#6365](https://github.com/microsoft/rushstack/pull/6365) | [api-extractor] Fix `typeof import()` of local modules | 2027-01-01 | - |
+| 🟡 Open | [rushstack#6366](https://github.com/microsoft/rushstack/pull/6366) | [api-extractor] Fix `bundledPackages` missing declarations imported from a folder | 2027-01-01 | - |
+| 🟡 Open | [amber#1388](https://github.com/amber-lang/amber/pull/1388) | fix(std): keep spaces and option-like lines in split_lines() on ksh | 2027-01-01 | - |
 
 ## Reviews
 
