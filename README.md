@@ -2,7 +2,7 @@
 
 Record of contributions from [MinhazCodes-R](https://github.com/MinhazCodes-R) to repositories I don't own. Open this folder as an Obsidian vault, or browse it on GitHub.
 
-_Last updated: 2026-12-31_
+_Last updated: 2027-01-01_
 
 ## Dashboard
 
@@ -18,9 +18,6 @@ _Last updated: 2026-12-31_
 | [dd-trace-go#6291](https://github.com/DataDog/dd-trace-go/pull/6291) | a check is failing |
 | [luau#3245](https://github.com/luau-lang/luau/pull/3245) | a check is failing |
 | [luau#3246](https://github.com/luau-lang/luau/pull/3246) | ericplane commented on 2026-12-28 |
-| [sdk-go#3046](https://github.com/temporalio/sdk-go/pull/3046) | CLAassistant commented on 2026-12-27 |
-| [sdk-go#3047](https://github.com/temporalio/sdk-go/pull/3047) | CLAassistant commented on 2026-12-27 |
-| [sdk-go#3048](https://github.com/temporalio/sdk-go/pull/3048) | CLAassistant commented on 2026-12-27 |
 <!-- needs-me:end -->
 
 ## Pull requests
