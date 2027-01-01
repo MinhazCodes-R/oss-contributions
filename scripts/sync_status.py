@@ -26,7 +26,7 @@ def fetch_state(owner, repo, number):
 
 AUTHOR = "MinhazCodes-R"
 SINCE = "2026-12-01"
-IGNORED = {"square-task-list-completed"}  # bots that post as ordinary users
+IGNORED = {"square-task-list-completed", "CLAassistant"}  # bots that post as ordinary users
 START, END = "<!-- needs-me:start -->", "<!-- needs-me:end -->"
 QUERY = """
 query($q: String!, $after: String) {
